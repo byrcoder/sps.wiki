@@ -1,1 +1,1 @@
-sps stream proxy server 用于网关代理模式，支持http方式
+sps stream proxy server support http, http-flv, rtmp
